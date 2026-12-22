@@ -1,6 +1,4 @@
-{
-  "termine": [
-    { "id": "2", "text": "10.07.2027",belegt2:true},
-    { "id": "3", "text": "14.08.2027"}
-  ]
-}
+"termine": [
+  { "id": "2", "text": "10.07.2027", "belegt2": true },
+  { "id": "3", "text": "24.07.2027", "belegt2": false }
+]
